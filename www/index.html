@@ -20,6 +20,9 @@
         <a href="taskflow_guide.pdf" download="TaskFlow-Guide.pdf" class="PDFinstaller" id="guideDownload">
             Open guide
         </a>
+            <div class="toggle">
+            <input onclick="document.body.classList.toggle('dark')" type="radio" class="checkbox" >
+            </div>
         <div class="img-row">
             <img src="logo.jpg" alt="Logo 1">
             <img src="logo2.png" alt="Logo 2">
@@ -38,8 +41,9 @@
             <h2>About</h2>
         </div>
         <p>TaskFlow is made by rusidevelops. It started as a simple private test app but it started growing.</p>
-        <p class="version">v0.9</p>
+        <p class="version">v1.0</p>
     </div>
+
 
     <div id="contact" class="page">
         <div class="page-header">
@@ -63,6 +67,9 @@
     </label>
     <button class="submit" type="submit">Send message</button>
     </form>
+    <a href="#home">
+        <button>Back to your tasks?</button>
+    </a>
     </div>
 
     <script src="main.js?v=2"></script>

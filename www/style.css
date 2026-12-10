@@ -12,6 +12,26 @@ body {
     -webkit-tap-highlight-color: transparent;
     overscroll-behavior-y: none;
 }
+body.dark .cont,
+body.dark .page,
+body.dark nav,
+body.dark .task,
+body.dark{
+    background-color: black;
+    color: white;
+}
+
+.checkbox{
+    appearance: none;
+    -webkit-appearance: none;
+    background: white;
+    width: 1px;
+    height: 1px;
+    border-radius: 50%;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
 
 img {
     width: 100px;
@@ -173,6 +193,10 @@ h1 {
     color: white;
     background: red;
 }
+.tag-test{
+    background: radial-gradient( black, red);
+    color: white;
+}
 
 input {
     background: transparent;
@@ -296,6 +320,7 @@ form{
       border: none;
       color: white;
       border: 1px solid white;
+      user-select: none;
     }
 
     textarea{
@@ -330,7 +355,6 @@ form{
         margin-bottom: 10px;
     }
 
-
 @media (min-width: 768px) {
     .cont {
         max-width: 450px;
@@ -351,8 +375,22 @@ form{
     }
 
     .version{
-        width: 7%;
-        height: 7%;
+        width: 5%;
+        height: 5%;
         font-size: 15px;
+        border: 1px solid white;
+    }
+    .checkbox{
+        appearance: none;
+        -webkit-appearance: none;
+        background: transparent;
+        width: 5px;
+        height: 1px;
+        border-radius: 50%;
+        position: absolute;
+        top: 10px;
+        left: 10px;
     }
 }
+
+
